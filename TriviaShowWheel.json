@@ -1,0 +1,271 @@
+{
+  "entries": [
+    {
+      "id": "text-1793488376578-0",
+      "type": "text",
+      "backgroundColor": "#0b132b",
+      "textColor": "#ffffff",
+      "weight": 2,
+      "value": "Gain 3x",
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "fontSize": 14
+    },
+    {
+      "id": "text-1793488376579-1",
+      "type": "text",
+      "backgroundColor": "#1c2541",
+      "textColor": "#ffffff",
+      "weight": 5,
+      "value": "Gain 2x",
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "fontSize": 14
+    },
+    {
+      "id": "text-1793488376579-2",
+      "type": "text",
+      "backgroundColor": "#3a506b",
+      "textColor": "#ffffff",
+      "weight": 7,
+      "value": "Gain 1x",
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "fontSize": 14
+    },
+    {
+      "id": "text-1793488376579-3",
+      "type": "text",
+      "backgroundColor": "#5bc0be",
+      "textColor": "#111827",
+      "weight": 6,
+      "value": "Gain 0.5x",
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "fontSize": 14
+    },
+    {
+      "id": "text-paste-1793488376578-3-0.4118139308616181",
+      "type": "text",
+      "value": "Lose 3x",
+      "backgroundColor": "#6fffe9",
+      "textColor": "#111827",
+      "weight": 1,
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "fontSize": 14
+    },
+    {
+      "id": "text-paste-1793488376578-4-0.49117261050420846",
+      "type": "text",
+      "value": "Lose 2x",
+      "backgroundColor": "#0b132b",
+      "textColor": "#ffffff",
+      "weight": 4,
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "fontSize": 14
+    },
+    {
+      "id": "text-paste-1793488376578-5-0.44037735055907223",
+      "type": "text",
+      "value": "Lose  1x",
+      "backgroundColor": "#1c2541",
+      "textColor": "#ffffff",
+      "weight": 6,
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "fontSize": 14
+    },
+    {
+      "id": "text-1793488839495-6",
+      "type": "text",
+      "backgroundColor": "#3a506b",
+      "textColor": "#ffffff",
+      "weight": 5,
+      "value": "Lose 0.5x",
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "fontSize": 14
+    },
+    {
+      "id": "text-1793488839495-8",
+      "type": "text",
+      "backgroundColor": "#5bc0be",
+      "textColor": "#111827",
+      "weight": 8,
+      "value": "Give away 3 faliure marks",
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "fontSize": 14
+    },
+    {
+      "id": "text-1793488839495-9",
+      "type": "text",
+      "backgroundColor": "#6fffe9",
+      "textColor": "#111827",
+      "weight": 6,
+      "value": "Must sell 1 - 3 faliure marks for auction, must sell atleat one",
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "fontSize": 14
+    },
+    {
+      "id": "text-1793488839495-10",
+      "type": "text",
+      "backgroundColor": "#0b132b",
+      "textColor": "#ffffff",
+      "weight": 5,
+      "value": "Steal 3 faliure marks from others",
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "fontSize": 14
+    },
+    {
+      "id": "text-1793488839495-11",
+      "type": "text",
+      "backgroundColor": "#1c2541",
+      "textColor": "#ffffff",
+      "weight": 4,
+      "value": "Swap faliure marks",
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "fontSize": 14
+    },
+    {
+      "id": "text-1793488839495-12",
+      "type": "text",
+      "backgroundColor": "#3a506b",
+      "textColor": "#ffffff",
+      "weight": 4,
+      "value": "Steal 50 points",
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "fontSize": 14
+    },
+    {
+      "id": "text-1793488839495-13",
+      "type": "text",
+      "backgroundColor": "#5bc0be",
+      "textColor": "#111827",
+      "weight": 4,
+      "value": "First place gives you 100 point, If your are 1st place you give to the last player",
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "fontSize": 14
+    },
+    {
+      "id": "text-1793488839495-14",
+      "type": "text",
+      "backgroundColor": "#6fffe9",
+      "textColor": "#111827",
+      "weight": 4,
+      "value": "Recharge ability",
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "fontSize": 14
+    },
+    {
+      "id": "text-1793488839496-15",
+      "type": "text",
+      "backgroundColor": "#0b132b",
+      "textColor": "#ffffff",
+      "weight": 3,
+      "value": "Improve Linux trashing",
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "fontSize": 14
+    },
+    {
+      "id": "text-1793488839496-16",
+      "type": "text",
+      "backgroundColor": "#1c2541",
+      "textColor": "#ffffff",
+      "weight": 2,
+      "value": "Imporve defend trump post",
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "fontSize": 14
+    },
+    {
+      "id": "text-1793488839496-17",
+      "type": "text",
+      "backgroundColor": "#3a506b",
+      "textColor": "#ffffff",
+      "weight": 2,
+      "value": "Imporve Try sell one item in sight",
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "fontSize": 14
+    },
+    {
+      "id": "text-1793488839496-18",
+      "type": "text",
+      "backgroundColor": "#5bc0be",
+      "textColor": "#111827",
+      "weight": 3,
+      "value": "Gain one faliure mark",
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "fontSize": 14
+    },
+    {
+      "id": "text-1793488839496-19",
+      "type": "text",
+      "backgroundColor": "#6fffe9",
+      "textColor": "#111827",
+      "weight": 22,
+      "value": "Nothing happends",
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "fontSize": 14
+    }
+  ],
+  "inputText": "Gain 3x\nGain 2x\nGain 1x\nGain 0.5x\nLose 3x\nLose 2x\nLose  1x\nLose 0.5x\nGive away 3 faliure marks\nMust sell 1 - 3 faliure marks for auction, must sell atleat one\nSteal 3 faliure marks from others\nSwap faliure marks\nSteal 50 points\nFirst place gives you 100 point, If your are 1st place you give to the last player\nRecharge ability\nImprove Linux trashing\nImporve defend trump post\nImporve Try sell one item in sight\nGain one faliure mark\nNothing happends",
+  "customSettings": {
+    "soundType": "drum",
+    "volume": 15,
+    "showConfetti": true,
+    "spinSound": "/sounds/spin/tick_roulette.wav",
+    "winnerSound": "twinkling-star",
+    "winnerVolume": 80,
+    "spinTime": 10,
+    "maxNames": 1000,
+    "displayDuplicates": true,
+    "spinSlowly": false,
+    "showTitle": true,
+    "showWinnerPopup": true,
+    "showWinnerResult": true,
+    "autoSwitchToResults": false,
+    "pageBackground": "classic",
+    "winnerDisplayMode": "on-wheel",
+    "winnerDisplayModeUserSet": false,
+    "winnerPopupStyle": "flat",
+    "blindMode": false,
+    "pointerMatchSegmentColor": true,
+    "fontFamily": "Inter, system-ui, sans-serif",
+    "fontSize": 14,
+    "winnerMessage": "Congratulations!",
+    "showRemoveButton": true,
+    "centerButtonStyle": "classic",
+    "confettiType": "default",
+    "wheelTexture": "none",
+    "wheelTextureOpacity": 0.6,
+    "themeColors": [
+      "#0b132b",
+      "#1c2541",
+      "#3a506b",
+      "#5bc0be",
+      "#6fffe9"
+    ],
+    "saveEntries": true,
+    "saveSettings": true,
+    "palette": [
+      "#0b132b",
+      "#1c2541",
+      "#3a506b",
+      "#5bc0be",
+      "#6fffe9"
+    ]
+  },
+  "results": [],
+  "templateConfig": {
+    "allowColorRandomization": false,
+    "defaultColors": [
+      "#0b132b",
+      "#1c2541",
+      "#3a506b",
+      "#5bc0be",
+      "#6fffe9"
+    ],
+    "backgroundImage": null,
+    "centerImage": null,
+    "disableImageUpload": false,
+    "lockedSettings": {
+      "fontSize": false,
+      "fontFamily": false,
+      "maxNames": false,
+      "displayDuplicates": false
+    }
+  }
+}
